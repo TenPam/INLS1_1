@@ -1,0 +1,19 @@
+/* min-width:992px */
+
+div.all_places_to_see {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: 
+    space-between;
+
+}
+
+div.single_place {
+    width: 48%;
+}
+
+div.single_place img {
+    height: 220px;
+    object-fit: cover;
+}
